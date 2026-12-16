@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privatlivspolitik for Topped</title>
+<style>
+body { font-family: system-ui, Arial, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem;
+       color: #17181A; background: #FFFFFF; line-height: 1.55; }
+h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem; }
+mark { background: #FFE38A; padding: 0 .15em; }
+code { background: #F3F3F1; padding: 0 .2em; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<h1>Privatlivspolitik for Topped</h1>
+<p><strong>Status:</strong> UDKAST 2026-12-16. Skrevet af udvikleren uden juridisk gennemgang. Den er ikke juridisk godkendt. Esben har valgt ikke at bruge en jurist. <strong>Sidst opdateret:</strong> 2026-12-16</p>
+<p><strong>Dataansvarlig:</strong> Esben Juul Rasmussen, Middelfart, Danmark <strong>Kontakt:</strong> crux.support@protonmail.com <strong>Appen:</strong> Topped (Android). Pakkenavn <code>dk.esben.bouldermap</code>. <strong>Aldersgrænse:</strong> Topped er til personer på 15 år og derover. Se punkt 9.</p>
+<hr>
+<h2>1. Hvad Topped er</h2>
+<p>Topped er en app til klatrere. Du logger de ruter, du har klaret, og du kan gemme væggene i 3D. Du kan dele ruter med venner. Appen virker uden internet. Det meste af det, du logger, ligger på din telefon. Hallen i appen er Lillebælt.</p>
+<h2>2. Hvad vi gemmer, og hvor</h2>
+<p><strong>På din telefon</strong> (Topped-appens database på telefonen):</p>
+<ul>
+<li>Ruter, bestigninger, noter, grader og vægge, som du opretter eller synkroniserer. Hallen er Lillebælt.</li>
+<li>Fotos, du tager eller vælger i appen, og fotos af ruter og vægge, som appen laver ud fra dine 3D-scanninger.</li>
+<li>3D-scanninger af vægge, som du selv har lavet eller importeret (PLY-filer).</li>
+<li>Optagelser til 3D (billeder og kamerapositioner). De ligger kun på telefonen og sendes aldrig til serveren.</li>
+<li>Sikkerhedskopier, du selv laver med knappen i appen. De gemmes der, hvor du vælger.</li>
+</ul>
+<p><strong>Hvis du logger ind med Google</strong>, gemmes også på serveren:</p>
+<ul>
+<li><strong>Din konto:</strong> e-mailadressen, navnet og profilbilledet fra din Google-konto, samt en vennekode på seks tegn, som appen laver. Du kan selv ændre dit visningsnavn i appen.</li>
+<li><strong>Det, du synkroniserer:</strong> vægge, grader, ruter, bestigninger, noter, rutebilleder og 3D-scanninger i en delt udgave. En 3D-scanning sendes i fuld udgave, hvis den er lille nok, ellers i en mindre udgave. Synkronisering sker, når du er logget ind og har internet. Det du sletter, bliver markeret som slettet, så andre telefoner også får det at vide.</li>
+<li><strong>Noter:</strong> Noter på ruter og bestigninger ligger også på serveren. Kun du kan se dem, medmindre du deler en rutes noter med venner (punkt 4).</li>
+<li>Hvad venner kan se, står i punkt 4.</li>
+</ul>
+<p><strong>Hvor serveren kører:</strong> Serveren kører i dag på en computer, som Esben ejer, i Danmark. Der er ingen hostingudbyder. Hvis serveren flyttes, opdateres denne politik, før flytningen sker.</p>
+<p><strong>Adgang til serveren:</strong> Forbindelsen mellem appen og serveren går via Tailscale Funnel. Tailscale er et amerikansk firma. Trafikken går gennem Tailscales servere, på vej til serveren. Det betyder, at dine data passerer Tailscales infrastruktur, også uden for EU. Vi har ikke undersøgt, om Tailscale kan læse indholdet af trafikken. Det er ikke afklaret, om der er indgået en databehandleraftale med Tailscale.</p>
+<p><strong>Google-login:</strong> Når du logger ind, åbner appen Googles loginside i din browser. Google håndterer loginet og giver os de oplysninger, der står under "Din konto" ovenfor. Google behandler dine data efter sin egen privatlivspolitik: https://policies.google.com/privacy</p>
+<p><strong>Det vi ikke gemmer:</strong> Vi gemmer ikke din GPS-position. Appen beder ikke om adgang til placering. Appen beder heller ikke om adgang til mikrofonen. Vi bruger ingen annoncer og ingen analyseværktøjer. Appen sender ingen fejlrapporter i version 1.</p>
+<h2>3. Kamera, QR-koder og ARCore</h2>
+<p><strong>Optagelse til 3D:</strong> Topped bruger telefonens kamera, når du optager en væg til 3D. Optagelsen bruger Google Play-tjenester for AR (ARCore), som finder telefonens bevægelse i rummet. Optagelserne bliver på din telefon og sendes ikke til serveren.</p>
+<p>Denne tekst er det krævede ARCore-oplysning, som også vises i appen ved optagelsen:</p>
+<p>&gt; Optagelsen bruger Google Play Services for AR (ARCore), som leveres af Google og er underlagt Googles privatlivspolitik.</p>
+<p>Vi kan ikke se fra appen, hvilke data ARCore sender til Google. Det står i Googles egen privatlivspolitik: https://policies.google.com/privacy</p>
+<p><strong>QR-koder:</strong> Kameraet bruges også til at læse QR-koder med vennekoder. Scanneren læser koden på telefonen med Googles barcode-bibliotek (ML Kit). Appen gemmer ikke billederne fra scanneren.</p>
+<h2>4. Hvem der kan se hvad</h2>
+<ul>
+<li><strong>Kun dig:</strong> dine bestigninger, dine noter på bestigninger, dine optagelser og din log på telefonen. Noter på en rute deles aldrig, medmindre du vælger det.</li>
+<li><strong>Dine venner</strong> (kun når I begge har sagt ja til at være venner):</li>
+</ul>
+<p>  - Ruter, der er sat til "Kun venner": navn, grad, farve, væg, hal, dato, dit seneste resultat på ruten og rutebilledet.   - 3D-scanningen af væggen, kun for ruter, der er "Kun venner".   - Dit visningsnavn og dit profilbillede.   - Noter på en rute, hvis du har valgt "Del med venner" for ruten.</p>
+<ul>
+<li><strong>Ingen andre.</strong> Ruter, der er "Privat", kan venner ikke se. Dine optagelser ligger kun på telefonen. Vi sælger ingen data.</li>
+<li><strong>Dine egne ruter</strong>, også dem du har sat til "Privat", kan kun ses af dig.</li>
+</ul>
+<p><strong>Standarden for nye ruter er "Kun venner"</strong>, og noter bliver ikke delt. Du kan ændre det under Profil → sektionen Deling → Deling og konto.</p>
+<h2>5. Profilbillede</h2>
+<p>Du kan sætte et profilbillede under Profil. Billedet beskæres og gemmes på serveren, og det ser kun dine venner. Du kan slette det i Profil. Så fjernes det fra serveren med det samme. Hvis du sletter din konto, slettes billedet også.</p>
+<h2>6. Hvor længe vi gemmer data</h2>
+<ul>
+<li><strong>Serveren:</strong> Data ligger på serveren, til du sletter det, eller til du sletter din konto. Vi sletter ikke inaktive konti automatisk. En konto ligger, til du selv sletter den.</li>
+<li><strong>Sikkerhedskopier:</strong> Serveren laver en sikkerhedskopi hver nat, og de seneste syv gemmes. Derudover gemmes de 14 nyeste kopier som filer på serverens computer. Slettede data kan ligge i en kopi, indtil den er skiftet ud.</li>
+<li><strong>Serverens logfiler</strong> (hvilke adresser der er kaldt, hvornår og fra hvilken IP-adresse) gemmes i 5 dage.</li>
+<li><strong>Telefonen:</strong> Data ligger på telefonen, til du sletter det, eller til du afinstallerer appen.</li>
+</ul>
+<h2>7. Sletning</h2>
+<ul>
+<li><strong>Slet data på telefonen:</strong> Slet ruter, bestigninger og scanninger i appen, eller afinstaller appen. Sikkerhedskopi-filer, du har gemt uden for appen, skal du selv slette.</li>
+<li><strong>Slet din konto:</strong> Åbn Profil, og tryk på Slet konto i sektionen Deling. Det sletter din konto på serveren og alt, der hører til den: ruter, bestigninger, noter, billeder, 3D-scanninger, profilbillede og venskaber. Det kan ikke fortrydes. Din log på telefonen bliver, og den kan du slette selv.</li>
+<li><strong>Uden appen:</strong> Du kan bede om sletning ved at skrive til crux.support@protonmail.com. Se beskrivelsen på siden om sletning af konto.</li>
+</ul>
+<p>Når din konto er slettet, forsvinder dine venskaber, så dit navn og dine ruter ikke længere vises for dine tidligere venner. Kopier i sikkerhedskopierne slettes først, når de skiftes ud (punkt 6).</p>
+<h2>8. Dine rettigheder</h2>
+<p>Efter GDPR har du ret til indsigt, berigtigelse, sletning, begrænsning, indsigelse og dataportabilitet. Du kan også klage til Datatilsynet.</p>
+<p>Sådan udøver du dine rettigheder: skriv til crux.support@protonmail.com. Vi svarer inden for 30 dage. Vi kan kun ændre eller slette data, hvis vi kan se, at beskeden kommer fra den Google-konto, der hører til dataene.</p>
+<h2>9. Børn og aldersgrænse</h2>
+<p>Topped er til personer på 15 år og derover. Hvis du er under 15, må du ikke oprette en konto. Hvis vi får at vide, at en konto tilhører en person under 15 år, sletter vi kontoen.</p>
+<h2>10. Ændringer</h2>
+<p>Denne side har en dato nederst. Hvis vi ændrer noget væsentligt, skriver vi det her med en ny dato. Det er endnu ikke bygget ind i appen, at du skal bekræfte en ændring i appen.</p>
+<h2>11. Sikkerhed</h2>
+<p>Forbindelsen til serveren er krypteret (HTTPS). Serveren kræver login for det meste. Vennerne ser kun det, der er delt med dem. Serverens admin-side kan kun åbnes fra serverens egen computer.</p>
+<hr>
+<p><em>Sidst opdateret: 2026-12-16. Udvikler: Esben Juul Rasmussen.</em></p>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy for Topped</title>
+<style>
+body { font-family: system-ui, Arial, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem;
+       color: #17181A; background: #FFFFFF; line-height: 1.55; }
+h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem; }
+mark { background: #FFE38A; padding: 0 .15em; }
+code { background: #F3F3F1; padding: 0 .2em; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<h1>Privacy policy for Topped</h1>
+<p><strong>Status:</strong> DRAFT 2026-12-16. Written by the developer without legal review. It is not legally approved. The developer has chosen not to use a lawyer. <strong>Last updated:</strong> 2026-12-16</p>
+<p><strong>Data controller:</strong> Esben Juul Rasmussen, Middelfart, Denmark <strong>Contact:</strong> crux.support@protonmail.com <strong>App:</strong> Topped (Android). Package name <code>dk.esben.bouldermap</code>. <strong>Age limit:</strong> Topped is for people aged 15 and over. See section 9.</p>
+<hr>
+<h2>1. What Topped is</h2>
+<p>Topped is an app for climbers. You log the routes you have topped, and you can keep the walls in 3D. You can share routes with friends. The app works without internet. Most of what you log stays on your phone. The gym in the app is Lillebælt.</p>
+<h2>2. What we store, and where</h2>
+<p><strong>On your phone</strong> (the Topped database on the phone):</p>
+<ul>
+<li>Routes, ascents, notes, grades and walls that you create or sync. The gym is Lillebælt.</li>
+<li>Photos you take or choose in the app, and photos of routes and walls that the app makes from your 3D scans.</li>
+<li>3D scans of walls that you have made or imported (PLY files).</li>
+<li>Recordings for 3D (images and camera positions). They stay on the phone and are never sent to the server.</li>
+<li>Backups that you make yourself with the button in the app. They are saved where you choose.</li>
+</ul>
+<p><strong>If you log in with Google</strong>, the following is also stored on the server:</p>
+<ul>
+<li><strong>Your account:</strong> the e-mail address, name and profile picture from your Google account, and a six-character friend code that the app creates. You can change your display name in the app yourself.</li>
+<li><strong>What you sync:</strong> walls, grades, routes, ascents, notes, route pictures and 3D scans in a shared version. A 3D scan is sent in full if it is small enough, otherwise in a smaller version. Sync happens when you are logged in and have internet. What you delete is marked as deleted, so other phones are told too.</li>
+<li><strong>Notes:</strong> Notes on routes and ascents are also stored on the server. Only you can see them, unless you share a route's notes with friends (section 4).</li>
+<li>What friends can see is described in section 4.</li>
+</ul>
+<p><strong>Where the server runs:</strong> Today the server runs on a computer that Esben owns, in Denmark. There is no hosting company. If the server is moved, this policy is updated before the move.</p>
+<p><strong>How you reach the server:</strong> The connection between the app and the server goes through Tailscale Funnel. Tailscale is a company based in the United States. Traffic passes through Tailscale's servers on its way to our server. This means your data passes through Tailscale's infrastructure, including outside the EU. We have not checked whether Tailscale can read the content of the traffic. It is not settled whether a data processing agreement with Tailscale is in place.</p>
+<p><strong>Google login:</strong> When you log in, the app opens Google's login page in your browser. Google handles the login and gives us the information listed under "Your account" above. Google handles your data under its own privacy policy: https://policies.google.com/privacy</p>
+<p><strong>What we do not store:</strong> We do not store your GPS position. The app does not ask for access to location. The app does not ask for access to the microphone either. We use no advertising and no analytics tools. The app sends no crash reports in version 1.</p>
+<h2>3. Camera, QR codes and ARCore</h2>
+<p><strong>Recording for 3D:</strong> Topped uses the phone's camera when you record a wall for 3D. The recording uses Google Play services for AR (ARCore), which finds the phone's movement in the room. The recordings stay on your phone and are not sent to the server.</p>
+<p>This is the required ARCore notice, which the app also shows during the recording:</p>
+<p>&gt; The recording uses Google Play Services for AR (ARCore), which is provided by Google and governed by Google's privacy policy.</p>
+<p>We cannot see from the app what data ARCore sends to Google. Google's own privacy policy describes this: https://policies.google.com/privacy</p>
+<p><strong>QR codes:</strong> The camera is also used to read QR codes with friend codes. The scanner reads the code on the phone with Google's barcode library (ML Kit). The app does not save the images from the scanner.</p>
+<h2>4. Who can see what</h2>
+<ul>
+<li><strong>Only you:</strong> your ascents, your notes on ascents, your recordings and your log on the phone. Notes on a route are never shared unless you choose it.</li>
+<li><strong>Your friends</strong> (only when you have both accepted to be friends):</li>
+</ul>
+<p>  - Routes set to "Friends only": name, grade, colour, wall, gym, date, your latest result on the route, and the route picture.   - The 3D scan of the wall, only for routes set to "Friends only".   - Your display name and your profile picture.   - Notes on a route, if you have chosen "Share with friends" for the route.</p>
+<ul>
+<li><strong>Nobody else.</strong> Routes set to "Private" cannot be seen by friends. Your recordings stay on the phone. We sell no data.</li>
+<li><strong>Your own routes</strong>, including those set to "Private", can only be seen by you.</li>
+</ul>
+<p><strong>The default for new routes is "Friends only"</strong>, and notes are not shared. You can change this under Profile → the Sharing section → Sharing and account.</p>
+<h2>5. Profile picture</h2>
+<p>You can set a profile picture under Profile. The picture is cropped and stored on the server, and only your friends see it. You can delete it in Profile. It is then removed from the server straight away. If you delete your account, the picture is deleted too.</p>
+<h2>6. How long we keep data</h2>
+<ul>
+<li><strong>The server:</strong> Data stays on the server until you delete it, or until you delete your account. We do not delete inactive accounts automatically. An account stays until you delete it yourself.</li>
+<li><strong>Backups:</strong> The server makes a backup every night, and the last seven are kept. In addition, the 14 newest copies are kept as files on the server's computer. Deleted data can stay in a copy until that copy is replaced.</li>
+<li><strong>Server logs</strong> (which addresses were called, when, and from which IP address) are kept for 5 days.</li>
+<li><strong>The phone:</strong> Data stays on the phone until you delete it or uninstall the app.</li>
+</ul>
+<h2>7. Deletion</h2>
+<ul>
+<li><strong>Delete data on the phone:</strong> Delete routes, ascents and scans in the app, or uninstall the app. Backup files that you have saved outside the app must be deleted by you.</li>
+<li><strong>Delete your account:</strong> Open Profile, and tap Delete account in the Sharing section. This deletes your account on the server and everything that belongs to it: routes, ascents, notes, pictures, 3D scans, profile picture and friendships. It cannot be undone. Your log on the phone stays, and you can delete it yourself.</li>
+<li><strong>Without the app:</strong> You can ask for deletion by writing to crux.support@protonmail.com. See the page about deleting your account.</li>
+</ul>
+<p>When your account is deleted, your friendships are deleted too, so your name and routes no longer appear to your former friends. Copies in the backups are deleted when those backups are replaced (section 6).</p>
+<h2>8. Your rights</h2>
+<p>Under GDPR you have the right of access, rectification, erasure, restriction, objection and data portability. You can also complain to the Danish Data Protection Agency (Datatilsynet).</p>
+<p>To use your rights, write to crux.support@protonmail.com. We reply within 30 days. We can only change or delete data if we can see that the request comes from the Google account that the data belongs to.</p>
+<h2>9. Children and age limit</h2>
+<p>Topped is for people aged 15 and over. If you are under 15, you must not create an account. If we learn that an account belongs to a person under 15, we delete the account.</p>
+<h2>10. Changes</h2>
+<p>This page has a date at the bottom. If we change something significant, we write it here with a new date. It is not yet built into the app that you must confirm a change inside the app.</p>
+<h2>11. Security</h2>
+<p>The connection to the server is encrypted (HTTPS). The server requires login for most things. Friends only see what is shared with them. The server's admin page can only be opened from the server's own computer.</p>
+<hr>
+<p><em>Last updated: 2026-12-16. Developer: Esben Juul Rasmussen.</em></p>
+</body>
+</html>
