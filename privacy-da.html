@@ -15,7 +15,7 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 2rem 0; }
 </head>
 <body>
 <h1>Privatlivspolitik for Topped</h1>
-<p><strong>Status:</strong> UDKAST 2026-12-16. Skrevet af udvikleren uden juridisk gennemgang. Den er ikke juridisk godkendt. Esben har valgt ikke at bruge en jurist. <strong>Sidst opdateret:</strong> 2026-12-21</p>
+<p><strong>Status:</strong> UDKAST 2026-12-16. Skrevet af udvikleren uden juridisk gennemgang. Den er ikke juridisk godkendt. Esben har valgt ikke at bruge en jurist. <strong>Sidst opdateret:</strong> 2026-12-25</p>
 <p><strong>Dataansvarlig:</strong> Esben Juul Rasmussen, Middelfart, Danmark <strong>Kontakt:</strong> crux.support@protonmail.com <strong>Appen:</strong> Topped (Android). Pakkenavn <code>dk.esben.bouldermap</code>. <strong>Aldersgrænse:</strong> Topped er til personer på 15 år og derover. Se punkt 9.</p>
 <hr>
 <h2>1. Hvad Topped er</h2>
@@ -33,6 +33,7 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 2rem 0; }
 </li>
 <li>Sikkerhedskopier, du selv laver med knappen i appen. De gemmes der, hvor du vælger.
 </li></ul>
+<p><strong>Hvis du skriver til os:</strong> Knappen "Meld fejl eller idé" åbner din egen mail-app med appens version, telefonens model, Android-version og sprog nederst. Du kan se og slette det, før du sender. Vi får det kun, hvis du selv sender mailen, sammen med din e-mailadresse og det, du skriver, og bruger det kun til at svare og rette fejlen.</p>
 <p><strong>Hvis du logger ind med Google</strong>, gemmes også på serveren:</p>
 <ul>
 <li><strong>Din konto:</strong> e-mailadressen, navnet og profilbilledet fra din Google-konto, samt en vennekode på seks tegn, som appen laver. Du kan selv ændre dit visningsnavn i appen.
@@ -45,8 +46,8 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 2rem 0; }
 </li>
 <li>Hvad venner kan se, står i punkt 4.
 </li></ul>
-<p><strong>Hvor serveren kører:</strong> Serveren kører i dag på en computer, som Esben ejer, i Danmark. Der er ingen hostingudbyder. Hvis serveren flyttes, opdateres denne politik, før flytningen sker.</p>
-<p><strong>Adgang til serveren:</strong> Forbindelsen mellem appen og serveren går via Tailscale Funnel. Tailscale er et amerikansk firma. Trafikken går gennem Tailscales servere, på vej til serveren. Det betyder, at dine data passerer Tailscales infrastruktur, også uden for EU. Vi har ikke undersøgt, om Tailscale kan læse indholdet af trafikken. Det er ikke afklaret, om der er indgået en databehandleraftale med Tailscale.</p>
+<p><strong>Hvor serveren kører:</strong> Fra 26. december 2026 kører serveren på en lejet server hos Hetzner Online GmbH (Tyskland), i et datacenter i Helsinki, Finland. Data ligger altså i EU. Hetzner driver maskinen og behandler data for os som databehandler; Hetzner bruger ikke dine data til noget selv. Før 26. december 2026 kørte serveren på en computer, som Esben ejer, i Danmark. Hvis serveren flyttes igen, opdateres denne politik, før flytningen sker.</p>
+<p><strong>Adgang til serveren:</strong> Appen taler direkte med serveren på https://api.toppedapp.eu over en krypteret forbindelse (HTTPS). Der er ingen mellemled. Indtil 26. december 2026 gik forbindelsen via Tailscale Funnel. Tailscale er et amerikansk firma, så trafikken passerede dengang Tailscales servere, også uden for EU.</p>
 <p><strong>Google-login:</strong> Når du logger ind, åbner appen Googles loginside i din browser. Google håndterer loginet og giver os de oplysninger, der står under "Din konto" ovenfor. Google behandler dine data efter sin egen privatlivspolitik: https://policies.google.com/privacy</p>
 <p><strong>Det vi ikke gemmer:</strong> Vi gemmer ikke din GPS-position. Appen beder ikke om adgang til placering. Appen beder heller ikke om adgang til mikrofonen. Vi bruger ingen annoncer og ingen analyseværktøjer. Appen sender ingen fejlrapporter i version 1.</p>
 <h2>3. Kamera, QR-koder og ARCore</h2>
@@ -71,8 +72,10 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 2rem 0; }
 </li>
 <li>Hvor mange likes en delt rute har fået. Hvem der likede den, ser kun ejeren af ruten.
 </li>
-<li>Badges: dine venner ser, hvilke badges du har optjent (fx hårdeste grad og antal sessioner nået). Private ruter tæller med, men venner får kun badgen, aldrig ruten, billedet eller hallen.</li>
-<li>Månedens tal på fanen Venner: hvor mange ruter du har toppet i måneden, den hårdeste grad (i måneden og i alt) og den dag, du sidst klatrede. Private ruter tæller med, men venner får kun tallene, aldrig ruten, billedet eller hallen.</li></ul>
+<li>Badges: dine venner ser, hvilke badges du har optjent (fx hårdeste grad og antal sessioner nået). Private ruter tæller med, men venner får kun badgen, aldrig ruten, billedet eller hallen.
+</li>
+<li>Månedens tal på fanen Venner: hvor mange ruter du har toppet i måneden, den hårdeste grad (i måneden og i alt) og den dag, du sidst klatrede. Private ruter tæller med, men venner får kun tallene, aldrig ruten, billedet eller hallen.
+</li></ul>
 </li>
 <li><strong>Ingen andre.</strong> Ruter, der er "Privat", kan venner ikke se. Dine optagelser ligger kun på telefonen. Vi sælger ingen data.
 </li>
@@ -112,6 +115,6 @@ hr { border: 0; border-top: 1px solid #ddd; margin: 2rem 0; }
 <h2>11. Sikkerhed</h2>
 <p>Forbindelsen til serveren er krypteret (HTTPS). Serveren kræver login for det meste. Vennerne ser kun det, der er delt med dem. Serverens admin-side kan kun åbnes fra serverens egen computer.</p>
 <hr>
-<p><em>Sidst opdateret: 2026-12-21. Udvikler: Esben Juul Rasmussen.</em></p>
+<p><em>Sidst opdateret: 2026-12-25. Udvikler: Esben Juul Rasmussen.</em></p>
 </body>
 </html>
